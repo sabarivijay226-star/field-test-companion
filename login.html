@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Officer Login | Field Test Companion</title>
+
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <header class="topbar">
+    <a class="brand" href="login.html">
+      <span class="brand-mark">FT</span>
+      <span>FIELD TEST COMPANION</span>
+    </a>
+  </header>
+
+  <main class="login-area">
+    <article class="login-card">
+      <section id="login-screen">
+        <p class="eyebrow">OFFICER ACCESS</p>
+        <h1>Sign in</h1>
+
+        <form id="login-form">
+          <label for="officer-id" class="form-label">Officer ID</label>
+          <input
+            id="officer-id"
+            class="form-control"
+            type="text"
+            placeholder="Enter Officer ID"
+            autocomplete="username"
+            required
+          >
+
+          <label for="password" class="form-label password-label">
+            Password
+          </label>
+          <input
+            id="password"
+            class="form-control"
+            type="password"
+            placeholder="Enter password"
+            autocomplete="current-password"
+            required
+          >
+
+          <p class="forgot-row">
+            <a href="#" id="show-forgot">Forgot password?</a>
+          </p>
+
+          <button class="btn sign-in-button" type="submit">Sign in</button>
+          <p class="message" id="login-message" aria-live="polite"></p>
+        </form>
+
+        <p class="signup-row">
+          Don’t have an account?
+          <a href="register.html">Create a new account</a>
+        </p>
+      </section>
+
+      <section id="forgot-screen" hidden>
+        <p class="eyebrow">PASSWORD RESET</p>
+        <h1>Reset password</h1>
+
+        <form id="forgot-form">
+          <label for="reset-officer-id" class="form-label">Officer ID</label>
+          <input
+            id="reset-officer-id"
+            class="form-control"
+            type="text"
+            placeholder="Enter Officer ID"
+            required
+          >
+          <button class="btn sign-in-button recovery-button" type="submit">
+            Request OTP
+          </button>
+          <p class="message" id="forgot-message" aria-live="polite"></p>
+        </form>
+
+        <button class="text-button" type="button" data-back-login>
+          Back to sign in
+        </button>
+      </section>
+
+      <section id="otp-screen" hidden>
+        <p class="eyebrow">PASSWORD RESET</p>
+        <h1>Verify OTP</h1>
+        <p class="demo-otp" id="demo-otp"></p>
+
+        <form id="otp-form">
+          <label for="otp" class="form-label">One-time password</label>
+          <input
+            id="otp"
+            class="form-control"
+            type="text"
+            inputmode="numeric"
+            maxlength="6"
+            placeholder="Enter OTP"
+            required
+          >
+          <button class="btn sign-in-button recovery-button" type="submit">
+            Verify OTP
+          </button>
+          <p class="message" id="otp-message" aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section id="new-password-screen" hidden>
+        <p class="eyebrow">PASSWORD RESET</p>
+        <h1>New password</h1>
+
+        <form id="new-password-form">
+          <label for="new-password" class="form-label">New password</label>
+          <input
+            id="new-password"
+            class="form-control"
+            type="password"
+            minlength="8"
+            required
+          >
+
+          <label for="confirm-password" class="form-label password-label">
+            Confirm password
+          </label>
+          <input
+            id="confirm-password"
+            class="form-control"
+            type="password"
+            minlength="8"
+            required
+          >
+
+          <button class="btn sign-in-button recovery-button" type="submit">
+            Save password
+          </button>
+          <p class="message" id="password-message" aria-live="polite"></p>
+        </form>
+      </section>
+    </article>
+  </main>
+</body>
+</html>

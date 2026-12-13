@@ -1,0 +1,54 @@
+.instructions-page {
+  width: min(900px, calc(100% - 32px));
+  margin: 36px auto;
+}
+
+.instructions-card {
+  padding: clamp(22px, 5vw, 40px);
+  border-top: 4px solid var(--amber);
+  background: rgba(255, 255, 255, 0.97);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.18);
+}
+
+.instructions-card h1 {
+  margin-bottom: 18px;
+}
+
+.instruction-note {
+  padding: 14px;
+  border-left: 3px solid var(--amber);
+  background: #f7f7f5;
+  color: #444;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+#kit-instructions-text {
+  margin: 20px 0;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+.load-error {
+  color: #a2392d;
+  font-size: 13px;
+}
+
+.back-link {
+  color: var(--black);
+  font-size: 13px;
+  text-decoration: none;
+}
+
+.continue-button {
+  display: inline-block;
+  padding: 12px 18px;
+  background: var(--black);
+  color: white;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+}

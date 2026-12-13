@@ -1,0 +1,135 @@
+.kit-page {
+  width: min(1050px, calc(100% - 36px));
+  margin: 0 auto;
+  padding: 48px 0;
+}
+
+.kit-heading {
+  margin-bottom: 28px;
+  padding: 28px;
+  border-top: 4px solid var(--amber);
+  background: rgba(255, 255, 255, 0.97);
+}
+
+.kit-heading h1 {
+  margin: 0 0 8px;
+  color: var(--black);
+  font-size: clamp(28px, 4vw, 38px);
+  font-weight: 700;
+}
+
+.kit-heading > p:last-child {
+  margin: 0;
+  color: var(--gray);
+  font-size: 14px;
+}
+
+.kit-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.kit-card {
+  padding: 22px;
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.97);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+
+.kit-choice {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  cursor: pointer;
+}
+
+.kit-choice input {
+  position: absolute;
+  opacity: 0;
+}
+
+.radio-mark {
+  width: 18px;
+  height: 18px;
+  flex: 0 0 18px;
+  margin-top: 2px;
+  border: 2px solid #777;
+  border-radius: 50%;
+}
+
+.kit-choice input:checked + .radio-mark {
+  border: 5px solid var(--amber);
+}
+
+.kit-choice input:focus-visible + .radio-mark {
+  outline: 3px solid rgba(200, 139, 44, 0.3);
+}
+
+.kit-title {
+  color: var(--black);
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.kit-card details {
+  margin: 16px 0 0 30px;
+  border-top: 1px solid var(--line);
+  padding-top: 12px;
+}
+
+.kit-card summary {
+  color: #805719;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.kit-card details p {
+  margin: 10px 0 0;
+  color: var(--gray);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.selection-message {
+  min-height: 20px;
+  margin: 18px 0 8px;
+  color: var(--black);
+  font-size: 14px;
+}
+
+.continue-button {
+  min-height: 48px;
+  padding: 0 24px;
+  border: 0;
+  background: var(--black);
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.continue-button:hover {
+  background: #383838;
+}
+
+.back-link {
+  color: var(--black);
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+@media (max-width: 650px) {
+  .kit-page {
+    padding: 28px 0;
+  }
+
+  .kit-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .kit-heading {
+    padding: 22px;
+  }
+}

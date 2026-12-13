@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Review test result</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="review-result.css">
+</head>
+
+<body>
+  <header class="topbar">
+    <a class="brand" href="login.html">
+      <span class="brand-mark">FT</span>
+      <span>FIELD TEST COMPANION</span>
+    </a>
+    <a class="back-link" href="capture-test.html">Back to photo</a>
+  </header>
+
+  <main class="review-card">
+    <p class="eyebrow">SPRINT 2 · TEST READING</p>
+    <h1>Review test result</h1>
+    <p class="intro">Compare the photo with the result guide for the exact kit used.</p>
+
+    <p class="selected-kit">
+      Selected kit: <strong id="selected-kit">Loading…</strong>
+    </p>
+
+    <section class="photo-section" aria-labelledby="photo-heading">
+      <h2 id="photo-heading">Captured test photo</h2>
+      <img id="photo-preview" alt="Captured test photo preview">
+      <p id="photo-message" role="status"></p>
+    </section>
+
+    <section class="result-section" aria-labelledby="result-heading">
+      <h2 id="result-heading">Record the observed result</h2>
+      <p>Choose the result that matches the kit’s official guide.</p>
+
+      <form id="result-form">
+        <fieldset>
+          <legend>Preliminary result</legend>
+
+          <label class="result-option">
+            <input type="radio" name="test-result" value="Positive" required>
+            <span>Positive</span>
+          </label>
+
+          <label class="result-option">
+            <input type="radio" name="test-result" value="Negative">
+            <span>Negative</span>
+          </label>
+
+          <label class="result-option">
+            <input type="radio" name="test-result" value="Inconclusive">
+            <span>Inconclusive</span>
+          </label>
+        </fieldset>
+
+        <button class="review-button" type="submit">Save result</button>
+      </form>
+
+      <p id="saved-message" class="saved-message" role="status"></p>
+    </section>
+
+    <p class="notice">
+      This demo does not interpret the photo automatically. Follow the exact kit
+      instructions and your organization’s approved process. Field results may
+      need confirmation.
+    </p>
+  </main>
+
+  <script src="review-result.js"></script>
+</body>
+</html>
